@@ -325,15 +325,6 @@
   margin: var(--space-2) 0 0;
 }
 
-.donateSingle {
-  max-width: 560px;
-  margin-top: var(--space-4);
-}
-
-.donateCard {
-  max-width: 560px;
-}
-
 /* ---------- Tutorial video section ---------- */
 .videoWrap {
   position: relative;

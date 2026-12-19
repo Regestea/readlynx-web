@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Header from "../../components/Header";
-import { Hero, Download, Features, Modes, Guide, Faq, Donate, Footer } from "../../components/Sections";
+import { Hero, Download, Features, Modes, Guide, Faq, Footer } from "../../components/Sections";
 import TutorialBanner from "../../components/TutorialBanner";
 import { LANGS, type Lang, SITE, siteUrl } from "../../lib/site";
 import { getDict } from "../../dictionaries";
@@ -110,7 +110,6 @@ export default async function LangPage({ params }: { params: Promise<{ lang: str
         <Modes dict={dict} />
         <Guide dict={dict} />
         <Faq dict={dict} />
-        <Donate dict={dict} />
         <Footer dict={dict} />
       </main>
     </>

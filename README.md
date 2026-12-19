@@ -30,6 +30,5 @@ Push to `main` → `.github/workflows/deploy.yml` builds and deploys `./out` to 
 
 ## TODO after first deploy
 
-- Put your real card number + holder name in `SITE.donateCardNumber` / `SITE.donateCardHolder` (`lib/site.ts`).
 - Add real screenshots to `public/` and wire them into the hero.
 - Update `NEXT_PUBLIC_SITE_URL` if the domain changes.

@@ -10,7 +10,6 @@ const en = {
     translate: "Translation",
     guide: "Guide",
     faq: "FAQ",
-    donate: "Donate",
     github: "GitHub",
     download: "Download",
   },
@@ -99,16 +98,6 @@ const en = {
       { q: "Does translating a PDF keep the original layout?", a: "Yes — ReadLynx preserves the page structure: tables, code blocks and figure positions survive translation, so the translated book reads like the original." },
       { q: "How do I verify downloads?", a: "Compare your file against SHA256SUMS.txt published on the same release page." },
     ] as { q: string; a: string }[],
-  },
-  donate: {
-    eyebrow: "Donate",
-    title: "Support ReadLynx",
-    sub: "Donations keep builds signed, docs updated and translation quality improving.",
-    cardTitle: "Donate via Donofa",
-    cardBody:
-      "One page for everyone: supporters in Iran can pay in rials and international supporters can pay by card — both through Donofa's secure checkout.",
-    cta: "Open the donation page",
-    note: "Opens donofa.com/regestea in a new tab. Every donation goes straight into keeping ReadLynx free.",
   },
   tutorial: {
     eyebrow: "Tutorial",

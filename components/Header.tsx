@@ -24,7 +24,6 @@ export default function Header({ lang, dict }: { lang: Lang; dict: Dictionary })
             <a href="#translate">{dict.nav.translate}</a>
             <a href="#guide">{dict.nav.guide}</a>
             <a href="#faq">{dict.nav.faq}</a>
-            <a href="#donate">{dict.nav.donate}</a>
           </nav>
           <div className={s.controls}>
             <div className={s.langSeg} role="group" aria-label={dict.lang.label}>

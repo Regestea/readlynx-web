@@ -5,7 +5,6 @@ export const SITE = {
   releasesLatest: "https://github.com/Regestea/readlynx/releases/latest",
   apiLatest: "https://api.github.com/repos/Regestea/readlynx/releases/latest",
   shaName: "SHA256SUMS.txt",
-  donateUrl: "https://donofa.com/regestea",
   tutorialVideo: "/readlynx-total.mp4",
   tutorialPoster: "/readlynx-total-poster.jpg",
   orgHome: "https://readlynx-books.github.io/",

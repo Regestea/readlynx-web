@@ -16,7 +16,6 @@ import { SITE, type Lang } from "../lib/site";
 import type { Dictionary } from "../dictionaries";
 import DownloadSection from "./DownloadSection";
 import AppScreenshots from "./AppScreenshots";
-import DonateCard from "./DonateCard";
 import s from "./site.module.css";
 
 const featureIcons = [Library, BookOpen, Languages, MessagesSquare, ScanEye, FileEdit, KeyRound, ShieldCheck];
@@ -180,24 +179,6 @@ export function Faq({ dict }: { dict: Dictionary }) {
           </details>
         ))}
       </div>
-    </section>
-  );
-}
-
-export function Donate({ dict }: { dict: Dictionary }) {
-  return (
-    <section id="donate" className={`glass-card ${s.section}`}>
-      <div className={s.sectionHead}>
-        <span className="eyebrow">{dict.donate.eyebrow}</span>
-        <h2 className="section-title" style={{ marginTop: 12 }}>
-          {dict.donate.title}
-        </h2>
-        <p className="section-sub">{dict.donate.sub}</p>
-      </div>
-      <div className={s.donateSingle}>
-        <DonateCard dict={dict} />
-      </div>
-      <p className={s.tip}>{dict.donate.note}</p>
     </section>
   );
 }
